@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.33.3"
+  version: "0.33.4"
 
 package:
   name: soco
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/soco/soco-${{ version }}.tar.gz
-  sha256: 0505723c41bf1beaec8fdcb8f0c83f5d0f8ea05ae5082ac9a4c9178005a73be1
+  sha256: 519a80eb9471e385596696ed8fc7a8e7003aba2faea5831c12dea73555e69ff9
 
 build:
   number: 0
